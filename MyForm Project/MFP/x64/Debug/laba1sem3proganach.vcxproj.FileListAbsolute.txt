@@ -1,0 +1,3 @@
+C:\Users\Acer\Desktop\Новая папка\прога\3 семестр\laba1sem3proganach\laba1sem3proganach\x64\Debug\laba1sem3proganach.vcxproj.AssemblyReference.cache
+C:\Users\Acer\Desktop\Новая папка\прога\3 семестр\laba1sem3proganach\laba1sem3proganach\x64\Debug\laba1sem3proganach.MyForm.resources
+C:\Users\Acer\Desktop\Новая папка\прога\3 семестр\laba1sem3proganach\laba1sem3proganach\x64\Debug\laba1sem3proganach.vcxproj.GenerateResource.cache
